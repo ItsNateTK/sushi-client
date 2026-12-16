@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "sushiclient",
+  "version": "${version}",
+  "name": "Sushi Client",
+  "description": "A fresh, hand-rolled main menu. Custom loading screen, animated buttons and sounds. Only touches the title screen - nothing in-game.",
+  "authors": ["Sushi Client"],
+  "license": "MIT",
+  "icon": "assets/sushiclient/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.sushiclient.SushiClient"]
+  },
+  "mixins": ["sushiclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": ">=1.21 <1.21.2",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "essential": "*",
+    "modmenu": "*"
+  }
+}
